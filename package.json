@@ -1,6 +1,6 @@
 {
     "name": "@bric/rex-types",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "description": "REX module defining conversational data types for recording inter-personal or inter-machine exchanges.",
     "keywords": [
         "extension",
@@ -29,10 +29,11 @@
         "test:debug": "playwright test --debug",
         "test:headed": "playwright test --headed",
         "test:ui": "playwright test --ui",
-        "test:unit": "playwright test specs/"
+        "test:unit": "playwright test specs/",
+        "release:tag": "node scripts/tag-release.mjs"
     },
     "dependencies": {
-        "@bric/rex-core": "github:bric-digital/rex-core",
+        "@bric/rex-core": "github:bric-digital/rex-core#v0.1.0",
         "@js-temporal/polyfill": "^0.5.1",
         "@types/check-types": "^11.2.2",
         "check-types": "^11.2.3"
