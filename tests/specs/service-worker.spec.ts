@@ -2,7 +2,7 @@
 
 import { test, expect } from './fixtures.js';
 
-import { DateString } from '../../src/types.mjs';
+import { DateString } from '@bric/rex-core/types';
 
 test('Service worker test: DateString', async ({serviceWorker}) => {
   return new Promise<void>((resolve) => {
