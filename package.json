@@ -33,7 +33,7 @@
         "release:tag": "node scripts/tag-release.mjs"
     },
     "dependencies": {
-        "@bric/rex-core": "github:bric-digital/rex-core#v0.1.0",
+        "@bric/rex-core": "github:bric-digital/rex-core#v1.0.0",
         "@js-temporal/polyfill": "^0.5.1",
         "@types/check-types": "^11.2.2",
         "check-types": "^11.2.3"
